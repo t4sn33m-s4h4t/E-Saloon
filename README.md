@@ -1,5 +1,7 @@
 # E-Saloon — Skip the wait at the salon | Dhaka
 
+**Live: https://e-saloon.vercel.app/**
+
 Salon queue system for Dhaka, Bangladesh.
 
 Going to the salon usually means sitting and waiting a long time. With E-Saloon,
