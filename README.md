@@ -11,6 +11,10 @@ themselves with location, services, pricelist and photos, and manage the queue f
 a PIN-protected dashboard. **Pay offline at the salon** — cash, bKash or Nagad at
 the counter. No online payment, no commission.
 
+## Screenshot
+
+![E-Saloon homepage](screenshot.png)
+
 ## Features
 
 - **Homepage** — hero, how it works, search/filter salons by Dhaka area
