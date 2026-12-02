@@ -5,6 +5,28 @@ export const metadata: Metadata = {
   title: 'E-Saloon — Skip the wait at the salon | Dhaka',
   description: 'Salon queue system for Dhaka. Salons register with location and pricelist, customers take a serial, see their approx wait time and a live timer. Pay offline at the salon.',
   icons: { icon: '/favicon.svg' },
+  metadataBase: new URL('https://e-saloon.vercel.app'),
+  openGraph: {
+    title: 'E-Saloon — Skip the wait at the salon | Dhaka',
+    description: 'Salon queue system for Dhaka. Salons register with location and pricelist, customers take a serial, see their approx wait time and a live timer. Pay offline at the salon.',
+    url: 'https://e-saloon.vercel.app',
+    siteName: 'E-Saloon',
+    type: 'website',
+    images: [
+      {
+        url: 'https://raw.githubusercontent.com/t4sn33m-s4h4t/E-Saloon/main/screenshot.png',
+        width: 1280,
+        height: 800,
+        alt: 'E-Saloon — salon queue system for Dhaka',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'E-Saloon — Skip the wait at the salon | Dhaka',
+    description: 'Salon queue system for Dhaka. Salons register with location and pricelist, customers take a serial, see their approx wait time and a live timer. Pay offline at the salon.',
+    images: ['https://raw.githubusercontent.com/t4sn33m-s4h4t/E-Saloon/main/screenshot.png'],
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
